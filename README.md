@@ -1,5 +1,4 @@
 # Databricks-API-Pipeline
-A project based in Databricks where data is extracterd transformed in DB and loaded into containers in Azure in a madalion architecture.
 
 A Databricks lakehouse that ranks Swedish municipalities for 50 new fast chargers. The decision uses three signals: many newly registered electric cars, fast growth in those registrations, and a low electricity price.
  
